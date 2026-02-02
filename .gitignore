@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Data
+# Ideally, very large CSVs should be ignored if they are publicly available
+# But if it's small/custom and needed for the repo, we can keep it.
+# movies_complete.csv is ~35MB, which is fine for GitHub (100MB limit).
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# VS Code
+.vscode/
